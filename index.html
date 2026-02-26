@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Birjoo Meghwal - Niramay Homeo Care</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background: #f1f5f9;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+        .card-container {
+            max-width: 380px;
+            width: 100%;
+            background: white;
+            border-radius: 40px;
+            box-shadow: 0 25px 50px -12px rgba(0,0,0,0.15);
+            overflow: hidden;
+            text-align: center;
+        }
+        .header-banner {
+            background: linear-gradient(135deg, #064e3b 0%, #065f46 100%);
+            height: 160px;
+            position: relative;
+        }
+        .photo-circle {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            border: 6px solid white;
+            position: absolute;
+            bottom: -70px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #e2e8f0;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        .photo-circle img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .whatsapp-btn { background-color: #25D366; }
+        .call-btn { border: 2.5px solid #065f46; color: #065f46; }
+    </style>
+</head>
+<body>
+
+    <div class="card-container">
+        <div class="header-banner">
+            <div class="pt-8 opacity-10 text-white font-black text-4xl tracking-widest uppercase italic">
+                NIRAMAY
+            </div>
+            
+            <div class="photo-circle">
+                <img src="https://i.imgur.com/tqKmtpr.jpeg" alt="Dr. Birjoo Meghwal">
+            </div>
+        </div>
+
+        <div class="mt-20 px-8 pb-10">
+            <h1 class="text-3xl font-black text-slate-800 tracking-tight leading-none uppercase">Dr. Birjoo Meghwal</h1>
+            <p class="text-emerald-700 font-bold text-sm uppercase tracking-widest mt-2 italic">B.H.M.S. | Homeopathic Physician</p>
+            
+            <div class="flex justify-center gap-2 mt-4">
+                <span class="bg-emerald-900 text-white px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-widest shadow-sm">Reg No: 9009</span>
+                <span class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-widest border border-amber-200 shadow-sm">Chronic Case Specialist</span>
+            </div>
+
+            <p class="text-slate-500 text-sm mt-8 leading-relaxed italic font-medium">
+                "Saalon purani aur la-ilaaj bimariyon ka surakshit aur prabhavi Homeopathic samadhan."
+            </p>
+
+            <div class="mt-10 space-y-4">
+                <a href="https://wa.me/918559851419?text=Namaste Dr. Birjoo, mujhe aapse paramarsh chahiye." 
+                   class="whatsapp-btn w-full flex items-center justify-center gap-3 text-white py-4 rounded-3xl font-black shadow-lg shadow-green-200 active:scale-95 transition-all">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-2.203 0-4.004 1.8-4.004 4.002 0 .822.254 1.585.687 2.212l-.493 1.817 1.85-.485c.604.39 1.321.62 2.083.62 2.203 0 4.004-1.8 4.004-4.002s-1.801-4.002-4.027-4.002zm2.147 5.676c-.11.31-.639.593-.884.629-.243.037-.46.063-1.344-.287-.88-.35-1.448-1.242-1.492-1.3-.044-.059-.363-.482-.363-.923 0-.441.23-.658.312-.748.082-.09.18-.113.239-.113.06 0 .119.001.171.004.056.002.131-.021.205.158.074.18.254.618.277.663.023.045.038.097.008.158-.03.06-.045.097-.09.149-.045.053-.095.118-.135.158-.046.046-.094.097-.04.187.054.091.24.395.514.639.352.314.647.411.738.456.09.045.143.037.195-.023.053-.06.225-.262.285-.353.06-.09.12-.075.202-.045.083.03.525.248.615.293.09.045.15.068.172.105.023.038.023.218-.087.528z"/></svg>
+                    Online WhatsApp Consult
+                </a>
+                
+                <a href="tel:8559851419" class="call-btn w-full flex items-center justify-center gap-3 bg-white py-4 rounded-3xl font-black active:scale-95 transition-all">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l2.27-2.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                    Emergency Call
+                </a>
+            </div>
+
+            <div class="mt-8 pt-6 border-t border-slate-100">
+                <h4 class="text-[11px] font-black text-emerald-800 uppercase tracking-widest mb-4">Master Clinical Solutions</h4>
+                <div class="grid grid-cols-2 gap-2 text-left">
+                    <div class="bg-slate-50 p-2 rounded-lg border border-slate-100">
+                        <p class="text-[9px] font-black text-emerald-700 uppercase">Chronic Care</p>
+                        <p class="text-[8px] text-slate-500 italic leading-tight">Skin (Psoriasis), Arthritis & Joint Pains</p>
+                    </div>
+                    <div class="bg-slate-50 p-2 rounded-lg border border-slate-100">
+                        <p class="text-[9px] font-black text-emerald-700 uppercase">Internal Health</p>
+                        <p class="text-[8px] text-slate-500 italic leading-tight">Gastritis, Thyroid & Lifestyle Disorders</p>
+                    </div>
+                    <div class="bg-slate-50 p-2 rounded-lg border border-slate-100">
+                        <p class="text-[9px] font-black text-emerald-700 uppercase">Family Care</p>
+                        <p class="text-[8px] text-slate-500 italic leading-tight">Child Immunity & Women's Hormonal Health</p>
+                    </div>
+                    <div class="bg-slate-50 p-2 rounded-lg border border-slate-100">
+                        <p class="text-[9px] font-black text-emerald-700 uppercase">Wellness</p>
+                        <p class="text-[8px] text-slate-500 italic leading-tight">Hair Fall, Stress & Sleep Disorders</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-slate-50 py-4 border-t border-slate-100">
+            <p class="text-[9px] font-black text-slate-300 uppercase tracking-widest">Niramay Homeo Care © 2026</p>
+        </div>
+    </div>
+
+</body>
+</html>
